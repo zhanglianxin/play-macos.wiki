@@ -2,13 +2,32 @@
 
 > https://brew.sh
 
-1. Useful CLIs (`nmap`, `telnet`, `tree`, `wget`)
+1. Useful CLIs
 
 ```
 brew install nmap telnet tree wget 
 ```
 
-2. Dev Env (Go, )
+2. Dev Env
 
-3. IDEs (PhpStorm, GoLand)
+   * PHP (built-in)
+
+   * Go
+
+   * Nginx
+
+   * MySQL, MongoDB
+
+   * Redis
+
+   * 
+
+   * MongoDB
+
+3. Editors and IDEs
+
+   * Sublime Text
+
+   * PhpStorm, GoLand
+
 
