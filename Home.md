@@ -31,12 +31,12 @@
 
    * Nginx
 
-   * MySQL, MongoDB
+   * ~~MySQL~~ (MariaDB), MongoDB
 
    * Redis
 
    ```
-   brew install php composer go nginx mysql mongodb redis
+   brew install php composer go nginx mariadb mongodb redis
    composer config -g repo.packagist composer https://packagist.phpcomposer.com
    ```
  
