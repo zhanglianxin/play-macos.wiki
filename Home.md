@@ -2,6 +2,17 @@
 
    > Referer: https://brew.sh
 
+   When you are done, ensure homebrew's environment is setup correctly.
+
+   ```
+   brew doctor
+
+   Warning: Homebrew's sbin was not found in your PATH but you have installed
+   formulae that put executables in /usr/local/sbin.
+   Consider setting the PATH for example like so
+     echo 'export PATH="/usr/local/sbin:$PATH"' >> ~/.bash_profile
+   ```
+
 1. Useful CLIs
 
    ```
@@ -36,7 +47,7 @@
    Crack it. (https://cynic.al/cracks.html)
 
    ```
-   shasum -a 256 "/Applications/Sublime Text.app/Contents/MacOS/Sublime Text" # 
+   shasum -a 256 "/Applications/Sublime Text.app/Contents/MacOS/Sublime Text"
    cp /Applications/Sublime\ Text.app/Contents/MacOS/Sublime\ Text "/Applications/Sublime Text.app/Contents/MacOS/Sublime Text.bak"
    sudo codesign -f -s - "/Applications/Sublime Text.app/Contents/MacOS/Sublime Text"
    vim /Applications/Sublime\ Text.app/Contents/MacOS/Sublime\ Text
@@ -54,3 +65,16 @@
    * PhpStorm, GoLand
 
      If want a specific version, please goto the official website. About cracking, ask for Google.
+
+   * Navicat
+
+     Crack it.
+
+     ```
+     git clone -b mac git@github.com:DoubleLabyrinth/navicat-keygen.git --depth=1
+     # and then follow the README.
+     ```
+
+   * Redis Desktop Manager
+
+     Thanks for the repo ([onewe/RedisDesktopManager-Mac](https://github.com/onewe/RedisDesktopManager-Mac)).
