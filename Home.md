@@ -1,18 +1,22 @@
 0. Package Manager (Homebrew)
 
-> https://brew.sh
+   > Referer: https://brew.sh
 
 1. Useful CLIs
 
-```
-brew install nmap telnet tree wget 
-```
+   ```
+   brew install nmap telnet tree wget 
+   ```
 
 2. Dev Env
 
-   * PHP (built-in)
+   * PHP (bundled 7.1.19)
+
+   * Composer
 
    * Go
+
+      ~~Binary distributions~~ (not recommended, because of cannot update automatically)
 
    * Nginx
 
@@ -20,14 +24,18 @@ brew install nmap telnet tree wget
 
    * Redis
 
-   * 
-
-   * MongoDB
-
+   ```
+   brew install php composer go nginx mysql mongodb redis
+   ```
+ 
 3. Editors and IDEs
 
    * Sublime Text
 
+   * Typora
+
+      ```
+      brew cask install typora
+      ```
+
    * PhpStorm, GoLand
-
-
