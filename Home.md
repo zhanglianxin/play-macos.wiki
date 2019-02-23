@@ -26,11 +26,24 @@
 
    ```
    brew install php composer go nginx mysql mongodb redis
+   composer config -g repo.packagist composer https://packagist.phpcomposer.com
    ```
  
 3. Editors and IDEs
 
-   * Sublime Text
+   * Sublime Text 3
+
+   Crack it. (https://cynic.al/cracks.html)
+
+   ```
+   shasum -a 256 "/Applications/Sublime Text.app/Contents/MacOS/Sublime Text" # 
+   cp /Applications/Sublime\ Text.app/Contents/MacOS/Sublime\ Text "/Applications/Sublime Text.app/Contents/MacOS/Sublime Text.bak"
+   sudo codesign -f -s - "/Applications/Sublime Text.app/Contents/MacOS/Sublime Text"
+   vim /Applications/Sublime\ Text.app/Contents/MacOS/Sublime\ Text
+   # `:%! xxd`, edit hexcode, `:%! xxd -r`, `:wq`
+   shasum -a 256 "/Applications/Sublime Text.app/Contents/MacOS/Sublime Text"
+   # and then input the dummy licence, done
+   ```
 
    * Typora
 
@@ -39,3 +52,5 @@
       ```
 
    * PhpStorm, GoLand
+
+     If want a specific version, please goto the official website. About cracking, ask for Google.
