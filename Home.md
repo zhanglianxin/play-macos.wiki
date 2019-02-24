@@ -105,3 +105,10 @@
    * Redis Desktop Manager
 
      Thanks for the repo ([onewe/RedisDesktopManager-Mac](https://github.com/onewe/RedisDesktopManager-Mac)).
+
+     About "*your security preferences allow installation of only apps from the app store*".
+
+     > a. https://apple.stackexchange.com/questions/294013/how-to-allow-install-of-non-app-store-or-identified-developers-on-macos-sierra
+     >
+     > b. http://www.synergy.com/wordpress_650164087/faqs/if-you-get-the-following-error-trying-to-install-kg-under-os-10-8-your-security-preferences-allow-installation-of-only-apps-from-the-mac-app-store-and-identified-developers/
+
