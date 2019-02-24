@@ -4,22 +4,26 @@
 
    When you are done, ensure homebrew's environment is setup correctly.
 
-   ```
+   ```shell
    brew doctor
 
-   Warning: Homebrew's sbin was not found in your PATH but you have installed
-   formulae that put executables in /usr/local/sbin.
-   Consider setting the PATH for example like so
-     echo 'export PATH="/usr/local/sbin:$PATH"' >> ~/.bash_profile
+   # Warning: Homebrew's sbin was not found in your PATH but you have installed
+   # formulae that put executables in /usr/local/sbin.
+   # Consider setting the PATH for example like so
+   #   echo 'export PATH="/usr/local/sbin:$PATH"' >> ~/.bash_profile
    ```
 
 1. Useful CLIs
 
-   ```
+   ```shell
    brew install nmap telnet tree wget 
    ```
 
 2. Dev Env
+
+   * ShadowsocksX-NG
+
+      Get it from `brew cask` (`shadowsocksx-ng`) or GitHub repo ([shadowsocks/ShadowsocksX-NG](https://github.com/shadowsocks/ShadowsocksX-NG/releases)).
 
    * PHP (bundled 7.1.19)
 
@@ -35,42 +39,65 @@
 
    * Redis
 
-   ```
-   brew install php composer go nginx mariadb mongodb redis
-   composer config -g repo.packagist composer https://packagist.phpcomposer.com
-   ```
+      ```shell
+      brew install php composer go nginx mariadb mongodb redis
+      composer config -g repo.packagist composer https://packagist.phpcomposer.com
+
+      # To enable PHP in Apache add the following to httpd.conf and restart Apache:
+      #     LoadModule php7_module /usr/local/opt/php/lib/httpd/modules/libphp7.so
+      # 
+      #     <FilesMatch \.php$>
+      #         SetHandler application/x-httpd-php
+      #     </FilesMatch>
+      # 
+      # Finally, check DirectoryIndex includes index.php
+      #     DirectoryIndex index.php index.html
+      # 
+      # The php.ini and php-fpm.ini file can be found in:
+      #     /usr/local/etc/php/7.3/
+      # 
+      # To have launchd start php now and restart at login:
+      #   brew services start php
+      # Or, if you don't want/need a background service you can just run:
+      #   php-fpm
+
+      # To have launchd start mongodb now and restart at login:
+      #   brew services start mongodb
+      # Or, if you don't want/need a background service you can just run:
+      #   mongod --config /usr/local/etc/mongod.conf
+      ```
  
 3. Editors and IDEs
 
    * Sublime Text 3
 
-   Crack it. (https://cynic.al/cracks.html)
+      Crack it. (https://cynic.al/cracks.html)
 
-   ```
-   shasum -a 256 "/Applications/Sublime Text.app/Contents/MacOS/Sublime Text"
-   cp /Applications/Sublime\ Text.app/Contents/MacOS/Sublime\ Text "/Applications/Sublime Text.app/Contents/MacOS/Sublime Text.bak"
-   sudo codesign -f -s - "/Applications/Sublime Text.app/Contents/MacOS/Sublime Text"
-   vim /Applications/Sublime\ Text.app/Contents/MacOS/Sublime\ Text
-   # `:%! xxd`, edit hexcode, `:%! xxd -r`, `:wq`
-   shasum -a 256 "/Applications/Sublime Text.app/Contents/MacOS/Sublime Text"
-   # and then input the dummy licence, done
-   ```
+      ```shell
+      shasum -a 256 "/Applications/Sublime Text.app/Contents/MacOS/Sublime Text"
+      cp /Applications/Sublime\ Text.app/Contents/MacOS/Sublime\ Text "/Applications/Sublime Text.app/Contents/MacOS/Sublime Text.bak"
+      sudo codesign -f -s - "/Applications/Sublime Text.app/Contents/MacOS/Sublime Text"
+      vim /Applications/Sublime\ Text.app/Contents/MacOS/Sublime\ Text
+      # `:%! xxd`, edit hexcode, `:%! xxd -r`, `:wq`
+      shasum -a 256 "/Applications/Sublime Text.app/Contents/MacOS/Sublime Text"
+      # and then input the dummy licence, done
+      ```
 
    * Typora
 
-      ```
+      ```shell
       brew cask install typora
       ```
 
    * PhpStorm, GoLand
 
-     If want a specific version, please goto the official website. About cracking, ask for Google.
+     If u want a specific version, please goto the official website. About cracking, ask for Google.
 
    * Navicat
 
      Crack it.
 
-     ```
+     ```shell
      git clone -b mac git@github.com:DoubleLabyrinth/navicat-keygen.git --depth=1
      # and then follow the README.
      ```
