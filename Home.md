@@ -40,8 +40,11 @@
 
    * Redis
 
+   * Sourcetree
+
       ```shell
       brew install php composer go nginx mariadb mongodb redis
+      brew cask install sourcetree
       composer config -g repo.packagist composer https://packagist.phpcomposer.com
 
       # To enable PHP in Apache add the following to httpd.conf and restart Apache:
@@ -67,7 +70,7 @@
       # Or, if you don't want/need a background service you can just run:
       #   mongod --config /usr/local/etc/mongod.conf
       ```
- 
+
 3. Editors and IDEs
 
    * Sublime Text 3
