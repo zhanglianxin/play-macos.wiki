@@ -16,7 +16,8 @@
 1. Useful CLIs
 
    ```shell
-   brew install nmap telnet tree wget 
+   brew install nmap telnet tree wget
+   brew cask install android-platform-tools # adb, fastboot
    ```
 
 2. Dev Env
