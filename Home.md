@@ -18,7 +18,6 @@
    ```shell
    brew install nmap telnet tree wget
    brew cask install android-platform-tools # adb, fastboot
-   brew cask install iterm2
    ```
 
 2. Dev Env
@@ -43,9 +42,11 @@
 
    * Sourcetree
 
+   * iTerm2
+
       ```shell
       brew install php composer go nginx mariadb mongodb redis
-      brew cask install sourcetree
+      brew cask install sourcetree iterm2
       composer config -g repo.packagist composer https://packagist.phpcomposer.com
 
       # To enable PHP in Apache add the following to httpd.conf and restart Apache:
