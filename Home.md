@@ -18,6 +18,7 @@
    ```shell
    brew install nmap telnet tree wget
    brew cask install android-platform-tools # adb, fastboot
+   brew cask install iterm2
    ```
 
 2. Dev Env
