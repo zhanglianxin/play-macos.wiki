@@ -73,6 +73,20 @@
       #   mongod --config /usr/local/etc/mongod.conf
       ```
 
+   * ProxyChains-NG
+
+      ```shell
+      brew install proxychains-ng
+      mkdir $HOME/.proxychains
+      cat > $HOME/.proxychains/proxychains.conf << EOF
+      [ProxyList]
+      socks5 127.0.0.1 1086
+      EOF
+      
+      echo 'alias pc4="proxychains4 -q"' >> ~/.bash_profile && source ~/.bash_profile
+      pc4 curl cip.cc # test it if works
+      ```
+
 3. Editors and IDEs
 
    * Sublime Text 3
