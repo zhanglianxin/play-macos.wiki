@@ -16,7 +16,7 @@
 1. Useful CLIs
 
    ```shell
-   brew install nmap telnet tree wget
+   brew install httpie nmap telnet tree wget
    brew cask install android-platform-tools # adb, fastboot
    ```
 
@@ -84,7 +84,10 @@
       EOF
       
       echo 'alias pc4="proxychains4 -q"' >> ~/.bash_profile && source ~/.bash_profile
-      pc4 curl cip.cc # test it if works
+      cp $(which curl) /usr/local/sbin/curl
+      cp $(which ssh) /usr/local/sbin/ssh
+      pc4 curl cip.cc # test if works
+      pc4 http -b ifconfig.co
       ```
 
 3. Editors and IDEs
@@ -131,4 +134,3 @@
      > a. https://apple.stackexchange.com/questions/294013/how-to-allow-install-of-non-app-store-or-identified-developers-on-macos-sierra
      >
      > b. http://www.synergy.com/wordpress_650164087/faqs/if-you-get-the-following-error-trying-to-install-kg-under-os-10-8-your-security-preferences-allow-installation-of-only-apps-from-the-mac-app-store-and-identified-developers/
-
