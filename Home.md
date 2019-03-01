@@ -90,6 +90,19 @@
       pc4 http -b ifconfig.co
       ```
 
+   * fish shell
+
+      ```shell
+      pc4 brew install fish
+      # You will need to add:
+      #   /usr/local/bin/fish
+      # to /etc/shells.
+      # 
+      # Then run:
+      #   chsh -s /usr/local/bin/fish
+      # to make fish your default shell.
+      ```
+
 3. Editors and IDEs
 
    * Sublime Text 3
