@@ -94,6 +94,8 @@
 
       ```shell
       pc4 brew install fish
+      ln -s ~/.bash_profile ~/.config/fish/config.fish
+
       # You will need to add:
       #   /usr/local/bin/fish
       # to /etc/shells.
