@@ -83,17 +83,17 @@
       socks5 127.0.0.1 1086
       EOF
       
-      echo 'alias pc4="proxychains4 -q"' >> ~/.bash_profile && source ~/.bash_profile
+      echo 'alias px="proxychains4 -q"' >> ~/.bash_profile && source ~/.bash_profile
       cp $(which curl) /usr/local/sbin/curl
       cp $(which ssh) /usr/local/sbin/ssh
-      pc4 curl cip.cc # test if works
-      pc4 http -b ifconfig.co
+      px curl cip.cc # test if works
+      px http -b ifconfig.co
       ```
 
    * fish shell
 
       ```shell
-      pc4 brew install fish
+      px brew install fish
       ln -s ~/.bash_profile ~/.config/fish/config.fish
 
       # You will need to add:
