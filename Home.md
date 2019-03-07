@@ -34,6 +34,8 @@
 
       ~~Binary distributions~~ (not recommended, because of cannot update automatically)
 
+   * Java
+
    * Nginx
 
    * ~~MySQL~~ (MariaDB), MongoDB
@@ -45,7 +47,8 @@
    * iTerm2
 
       ```shell
-      brew install php composer go nginx mariadb mongodb redis
+      brew tap caskroom/versions
+      brew install php composer go nginx mariadb mongodb redis java8
       brew cask install sourcetree iterm2
       composer config -g repo.packagist composer https://packagist.phpcomposer.com
 
