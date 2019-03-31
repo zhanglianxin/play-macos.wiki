@@ -93,7 +93,7 @@
       px http -b ifconfig.co
       ```
 
-   * fish shell
+   * ~~fish shell~~ (not compatible enough)
 
       ```shell
       px brew install fish
