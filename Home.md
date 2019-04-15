@@ -16,7 +16,7 @@
 1. Useful CLIs
 
    ```shell
-   brew install httpie nmap telnet tree wget
+   brew install httpie nmap telnet tree wget parallel
    brew cask install android-platform-tools # adb, fastboot
    ```
 
