@@ -150,6 +150,7 @@
      Others:
      * <https://blog.yowko.com/build-redis-desktop-manager-on-mac/>
      * <https://www.kany.me/mac_redis_desktop_manager/>
+     * <https://github.com/jjeejj/RedisDesktopManager-Release>
 
      About "*your security preferences allow installation of only apps from the app store*".
 
