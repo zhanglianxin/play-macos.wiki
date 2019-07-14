@@ -147,6 +147,10 @@
 
      Thanks for the repo ([onewe/RedisDesktopManager-Mac](https://github.com/onewe/RedisDesktopManager-Mac)).
 
+     Others:
+     * <https://blog.yowko.com/build-redis-desktop-manager-on-mac/>
+     * <https://www.kany.me/mac_redis_desktop_manager/>
+
      About "*your security preferences allow installation of only apps from the app store*".
 
      > a. https://apple.stackexchange.com/questions/294013/how-to-allow-install-of-non-app-store-or-identified-developers-on-macos-sierra
