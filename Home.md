@@ -32,7 +32,7 @@
 
    * Go
 
-      ~~Binary distributions~~ (not recommended, because of cannot update automatically)
+      ~~Binary distributions~~ (not recommended, cannot update automatically)
 
    * Java
 
